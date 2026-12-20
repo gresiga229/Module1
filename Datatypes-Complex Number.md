@@ -30,5 +30,8 @@ Complex number: (4+5j)
 Real part: 4.0
 Imaginary part: 5.0
 ```
+<img width="1108" height="525" alt="Screenshot 2026-12-20 224636" src="https://github.com/user-attachments/assets/34491d1a-1f36-4d3c-b092-cefb80b72fd6" />
+
 
 ## Result
+Thus, the Python program to create a complex number from two integer inputs and print its real and imaginary parts was executed successfully and the output was verified.
